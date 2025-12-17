@@ -1,0 +1,27 @@
+{
+  "submission_374564618": 
+    [(4, "I was able to understand your predictive task really well, especially when you show pictures of the different area in Minecraft. Like you said, I do notice that there are color differences between each biomes and predicting biome through colors makes a lot of sense."),
+     (5, "I really love that you didn't collect Minecraft biome data from an already available dataset, but instead create a code to collect the data from scratch. Additionally, your exploratory bar graph of each biome's count really help in showing how much of Minecraft is made out of plains and forest."),
+     (4, "Did really well in feature engineering to getting a better model like, cutting images in half. Additionally, I really like how you carefully examined the data to choose the correct k value for knn or increase your features until you find a good stopping place and don't overfit, however, I really would have liked it if you can explain what it means to increase the bits (16 to 128) or what it means to increase features because i'm not really sure what is meant by that."),
+     (5, "I really like how you set yourself a really high baseline of 80% accuracy to beat and took the time to tune your parameters manually and select features to end up with a result close to 90% accuracy (88.7%). Additionally, I love how you give images of incorrect prediction and explain where the classifier could have messed up, which explain the validity of your model's accuracy."),
+     (4, "I do think that there can be more research into related works as I have found 1 other work online (kaggle) besides the one mentioned that classify biomes as well. However, I do love that you put detail comparison between your work and another person's work.")],
+  "submission_374596644": 
+    [(4, "The task was explain very well and it meets the requirement, but it doesn't go above and beyond to be unique and it reminds me of assignment 1."),
+     (3, "Did explain where the dataset come from, and the EDA did show what each datapoint in the dataset looks like, but it is entirely missing the point of an EDA. It doesn't have graphs actually exploring the dataset, like maybe a distribution of ratings or maybe give a word graph exploring positive and negative ratings."),
+     (4, "Did a good job explaining the problem and the disadvantage/advantage of the model they used, but I feel like more models could have been explored with that kind of dataset."),
+     (2, "I do acknowledge that there is a slide title evaluation, but I don't quite understand what the baseline model and the ML model is evaluated on. There is no accuracy score or MSE or any sort of numbers to compare, the only number I see is the percentage of positive reviews or 1s, which doesn't give context on how well the model performs."),
+     (3, "It does give sources to other related works but it doesn't go into detail about how their results matches the work in the notebook file. It doesn't give numbers to compare, like accuracy.")],
+  "submission_374588611": 
+    [(4, "Did a good job of explaining what is the predictive task, which is to predict rating."),
+     (5, "There is a lot of interesting exploratory graphs explaining what data the dataset consist of, which allows me to gain insight as to what you are working with."),
+     (4, "The group did a good job on explaining each individual model, including why the baseline, SVD, was weak because of its inability to leverage review context, and they were able to explain time complexity of problem well. There is a lot of interesting new models that they used and I haven't seen before, but instead of solely focusing on text, ratings can be predicted in other ways; I would have loved to see one of the models use be the alpha, betaI, betaU update we learn in homework 3 or assignment 1, instead of just focusing on homework 4."),
+     (4, "Did a good job in general evaluating between the models and explaining why the final one is better"),
+     (4, "Did a good job on finding several other related work and comparing them to your work through a table.")],
+  "submission_374613089": 
+    [(4, "The project did a good job of explaining the task to be analyze, but it is not a unique task."),
+     (4, "The project gave several exploratory graphs like the distribution of ratings, users, and items, but it didn't go above and beyond to explore data."),
+     (4, "The project did a good job of applying what we learn into the project, but didn't get to explore more models outside of class."),
+     (4, "The project did a good job on creating a table to compare how their final model did better than their two baseline, but it only meet the bare requirements."),
+     (3, "It does give how the same dataset could have been used in other works, but I feel like it lacks detail as to how the results match other related works. I feel like there could ahve been more research done into related works.")],
+  "ranking": ["submission_374564618", "submission_374588611", "submission_374613089", "submission_374596644"]
+}
